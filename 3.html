@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CIDBServer - 管理员应聘</title>
+    <style>
+        body {font-family: Arial, sans-serif; margin: 20px; background-color: #f5f5f5;}
+        h1, h2 {color: #333;}
+        .form-section {margin: 20px 0; padding: 15px; background: #fff; border-radius: 8px;}
+        input {padding: 8px; margin: 8px 0; width: 300px; border: 1px solid #ddd; border-radius: 4px;}
+        button {padding: 10px 20px; background: #0099ff; color: #fff; border: none; border-radius: 4px; cursor: pointer;}
+        button:hover {background: #0077cc;}
+        a {color: #0066cc; text-decoration: none;}
+        a:hover {text-decoration: underline;}
+    </style>
+</head>
+<body>
+    <h1>CIDBServer 我的世界服务器</h1>
+    <h2>招募管理员</h2>
+
+    <div class="form-section">
+        <h3>管理员应聘表单</h3>
+        <p>填写以下信息，我们将通过邮箱联系你！</p>
+        <form action="mailto:cidbserver@cidbserver.ccwu.cc" method="post" enctype="text/plain">
+            <label for="name">你的名字：</label><br>
+            <input type="text" id="name" name="name" required><br>
+            <label for="email">你的邮箱：</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+            <button type="submit">点击发送邮箱</button>
+        </form>
+    </div>
+
+    <div class="form-section">
+        <h3>应聘须知</h3>
+        <p>1. 填写信息后提交，我们会向你的邮箱发送后续考核信息</p>
+        <p>2. 服务器提供专业技术支持，期待你的加入</p>
+        <p>官方应聘邮箱：<a href="mailto:cidbserver@cidbserver.ccwu.cc">cidbserver@cidbserver.ccwu.cc</a></p>
+    </div>
+
+    <div style="margin-top: 30px;">
+        <p><a href="index.html">返回主页</a> | <a href="ip.html">查看服务器IP/端口</a> | <a href="minecraft.html">下载Minecraft</a></p>
+    </div>
+
+    <script>
+        // Cookie提示（简单实现）
+        window.onload = function() {
+            if (!localStorage.getItem('cidb_cookie_accept')) {
+                alert('我们使用cookies来确保流畅的浏览体验。若继续使用本网站，我们认为你接受使用cookies。');
+                localStorage.setItem('cidb_cookie_accept', 'true');
+            }
+        }
+    </script>
+</body>
+</html>
